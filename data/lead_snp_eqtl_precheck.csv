@@ -1,0 +1,5 @@
+rsid,tissue,gene,qval,pval,slope
+rs6732310,Brain_Cerebellum,FANCL,0.0327786,2.63504e-05,-0.316205
+rs2413631,Brain_Cerebellum,RP11-12M9.4,0.0176512,2.21569e-05,0.476637
+rs28362947,Brain_Hypothalamus,AP000662.4,0.319358,0.000976198,-0.366967
+rs7166621,Brain_Spinal_cord_cervical_c-1,FBN1,0.19102,0.000213251,0.219418

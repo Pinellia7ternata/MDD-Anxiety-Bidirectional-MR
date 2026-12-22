@@ -1,0 +1,13 @@
+gene,locus,PP.H4,brain_regions,breadth_percentile,approved_links,typed_links,sources,top_drugs,tier
+FOLH1,258,0.897578,10,87.7,11,3,CancerCommons;ChEMBL;ClearityFoundationClinicalTrial;NCI;PharmGKB;TEND;TTD;TdgClinicalTrial,DOCETAXEL ANHYDROUS;LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN,Tier1_defensible
+GABBR1,153,0.985788,9,85.0,9,5,ChEMBL;NCI;TEND;TdgClinicalTrial,BACLOFEN;CALCIUM OXYBATE;MAGNESIUM OXYBATE;POTASSIUM OXYBATE;SODIUM OXYBATE,Tier1_defensible
+ERBB4,68,0.897481,3,53.2,27,12,CGI;CIViC;ChEMBL;DTC;DoCM;GuideToPharmacology;MyCancerGenome;MyCancerGenomeClinicalTrial;PharmGKB;TdgClinicalTrial,ACALABRUTINIB;AFATINIB DIMALEATE;DACOMITINIB ANHYDROUS;GEFITINIB;IBRUTINIB,Tier1_defensible
+ESR1,170,0.588943,2,37.1,229,31,CGI;CIViC;ChEMBL;ClearityFoundationBiomarkers;ClearityFoundationClinicalTrial;DTC;FDA;OncoKB;PharmGKB;TALC;TEND;TTD;TdgClinicalTrial,ALLYLESTRENOL;BAZEDOXIFENE ACETATE;CLOMIPHENE CITRATE;CYCLOFENIL;DIENESTROL,Tier1_defensible
+VAMP2,339,0.988656,12,92.9,4,1,ChEMBL;NCI;TEND;TdgClinicalTrial,BOTULINUM TOXIN TYPE B,Tier2_annotation_only
+MCHR1,371,0.996499,6,75.1,1,1,GuideToPharmacology,VENETOCLAX,Tier2_annotation_only
+ARID5B,232,0.968290,3,53.2,3,0,PharmGKB,,Tier2_annotation_only
+ASIC2,340,0.844885,2,37.1,1,0,PharmGKB,,Tier2_annotation_only
+CAMK1D,230,0.833911,1,13.5,2,0,DTC;PharmGKB,,Tier2_annotation_only
+SERPING1,259,0.953009,1,13.5,2,0,TTD;TdgClinicalTrial,,Tier2_annotation_only
+MMP9,365,0.993167,1,13.5,6,0,CIViC;PharmGKB;TTD,,Tier2_annotation_only
+EYA2,367,0.960375,1,13.5,4,0,DTC,,Tier2_annotation_only
